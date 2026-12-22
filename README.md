@@ -157,3 +157,7 @@ Install FFmpeg and download local Whisper model weights as needed. Build `refere
 - Adaptive labeled calibration: 0.886960
 
 The candidate does not demonstrate a practically meaningful gain over fixed lag on the fixture, and calibration slightly lowers the fixture mean. Report these outcomes honestly. Real-data evaluation, repeated neural training, external-dataset validation and neural vocoder validation remain pending. Q1 novelty must be checked against prior work and supported by statistically and practically meaningful gains on real data, or by a well-supported negative finding.
+
+## Visual research explainer
+
+The dependency-free static website in `website/` explains the research problem, methods, enhancements and verified synthetic evidence. It includes an interactive illustrative neural-lag simulator rather than real inference. Serve locally with `python -m http.server 8000 --directory website`; on Vercel use the repository's `website` root directory. No raw EEG, confidential manuscript files or model weights are served.

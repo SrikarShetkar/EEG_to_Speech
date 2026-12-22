@@ -1,0 +1,21 @@
+{
+  "provenance": "SYNTHETIC",
+  "models": [
+    {
+      "label": "Fixed lag",
+      "pcc": 0.8875526571130515
+    },
+    {
+      "label": "Joint multila\u0261 ridge",
+      "pcc": 0.8837352197567556
+    },
+    {
+      "label": "Adaptive zero-shot",
+      "pcc": 0.8875967648814682
+    },
+    {
+      "label": "Adaptive calibrated",
+      "pcc": 0.8869598612355334
+    }
+  ]
+}
