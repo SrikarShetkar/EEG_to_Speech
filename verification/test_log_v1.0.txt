@@ -1,0 +1,26 @@
+test_band_remove (test_adaptive.TestAdaptive.test_band_remove) ... ok
+test_calibration_isolation (test_adaptive.TestAdaptive.test_calibration_isolation) ... ok
+test_full_adaptive (test_adaptive.TestAdaptive.test_full_adaptive) ... ok
+test_simplex_recovery (test_adaptive.TestAdaptive.test_simplex_recovery) ... ok
+test_join_reference (test_adaptive.TestWhisperManifest.test_join_reference) ... ok
+test_audit (test_advanced.TestAdvanced.test_audit) ... ok
+test_chapter_disjoint (test_advanced.TestAdvanced.test_chapter_disjoint) ... ok
+test_complete_advanced_fold (test_advanced.TestAdvanced.test_complete_advanced_fold) ... ok
+test_dynamic_fit (test_advanced.TestAdvanced.test_dynamic_fit) ... ok
+test_exact_sign_flip (test_advanced.TestAdvanced.test_exact_sign_flip) ... ok
+test_holm (test_advanced.TestAdvanced.test_holm) ... ok
+test_matched_coverage (test_advanced.TestAdvanced.test_matched_coverage) ... ok
+test_no_dynamics (test_advanced.TestAdvanced.test_no_dynamics) ... ok
+test_wer (test_advanced.TestAdvanced.test_wer) ... ok
+test_constant_correlation (test_experiment.AuditTest.test_constant_correlation) ... ok
+test_input_controls (test_experiment.AuditTest.test_input_controls) ... ok
+test_known_signal (test_experiment.AuditTest.test_known_signal) ... ok
+test_lag_direction (test_experiment.AuditTest.test_lag_direction) ... ok
+test_no_stimulus_or_subject_overlap (test_experiment.AuditTest.test_no_stimulus_or_subject_overlap) ... ok
+test_null_cannot_zero (test_experiment.AuditTest.test_null_cannot_zero) ... ok
+test_retrieval_ties (test_experiment.AuditTest.test_retrieval_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.350s
+
+OK

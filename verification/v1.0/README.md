@@ -1,0 +1,1 @@
+These outputs are exclusively synthetic. No real participant EEG, audio, checkpoint, or transcript was used. See ../test_log_v1.0.txt. The one-command run completed both benchmarks, paired statistics, and cache audit. The optional real-data, PyTorch, Griffin-Lim and Whisper runtime dependencies were not available.

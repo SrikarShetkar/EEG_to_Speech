@@ -1,0 +1,49 @@
+{
+  "provenance": "SYNTHETIC",
+  "subjects": [
+    "sub-001",
+    "sub-002",
+    "sub-003"
+  ],
+  "stimuli": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06"
+  ],
+  "runs": 18,
+  "duration_minutes": 2.36843537414966,
+  "coverage": {
+    "sub-001": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "sub-002": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "sub-003": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ]
+  },
+  "missing_observed_chapters": {},
+  "duplicate_eeg": [],
+  "issues": [],
+  "passes_configured_coverage": true,
+  "note": "Structural checks only. Confirm stimulus identities, offsets, artifact handling and dataset provenance independently."
+}

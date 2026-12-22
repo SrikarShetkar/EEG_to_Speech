@@ -20,7 +20,7 @@ def reconstruct(mel,seed):
 def main(a):
     audit=json.loads(Path(a.preparation_audit).read_text())
     lookup={(r['subject'],r['stimulus']):r for r in audit}
-    rows=[]
+    rows=[];waveform_index=[]
     for p in sorted(Path(a.predictions).rglob('*.npz')):
         with np.load(p,allow_pickle=False) as z:
             if str(z['provenance'])!='REAL_MANIFEST':raise ValueError('Refuse synthetic waveform metrics')
@@ -37,9 +37,23 @@ def main(a):
                 if n<22050:continue
                 for name,est in [('oracle',oracle),('prediction',yhat)]:
                     rows.append(dict(subject=sub,stimulus=stim,model=p.parent.name,frame=i,condition=name,stoi=float(stoi(ref[:n],est[:n],22050,extended=False)),estoi=float(stoi(ref[:n],est[:n],22050,extended=True))))
+                    if a.waveforms:
+                        # Exact segment identifier independent of condition and prediction model.
+                        start_sample=start+i*256;segment=f'{start_sample}-{start_sample+n}'
+                        # Include model and condition in each unique file.
+                        model=f'{p.parent.name}_{name}'
+                        target=Path(a.waveforms).resolve()/sub/stim/model/f'{segment}.wav'
+                        target.parent.mkdir(parents=True,exist_ok=True)
+                        if target.exists():raise ValueError(f'Duplicate waveform destination {target}')
+                        sf.write(target,est[:n],22050,subtype='FLOAT')
+                        waveform_index.append(dict(subject=sub,stimulus=stim,segment=segment,model=model,audio=str(target),start_s=start_sample/22050,end_s=(start_sample+n)/22050))
+
     if not rows:raise ValueError('No valid real predictions')
+    if waveform_index:
+        with (Path(a.waveforms)/'waveform_index.csv').open('w',newline='') as f:
+            writer=csv.DictWriter(f,fieldnames=list(waveform_index[0]));writer.writeheader();writer.writerows(waveform_index)
     dest=Path(a.out);dest.parent.mkdir(parents=True,exist_ok=True)
     with dest.open('w',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('predictions');p.add_argument('preparation_audit');p.add_argument('manifest_root');p.add_argument('--out',required=True);p.add_argument('--seed',type=int,default=42);main(p.parse_args())
+    p=argparse.ArgumentParser();p.add_argument('predictions');p.add_argument('preparation_audit');p.add_argument('manifest_root');p.add_argument('--out',required=True);p.add_argument('--seed',type=int,default=42);p.add_argument('--waveforms',help='Optional private WAV export directory for ASR');main(p.parse_args())

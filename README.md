@@ -1,4 +1,4 @@
-# EEG-to-speech research extension (v0.1)
+# EEG-to-speech research extension (v1.0)
 A standalone **experimental implementation**, based on the supplied manuscript, not a modification of the authors' source. No real EEG result, acceptance probability or "90% complete" is claimed. The included fixture is synthetic and must never be cited as human evidence.
 
 ## Install & run
@@ -110,3 +110,50 @@ Models must share reference texts and segment keys. This only computes edit-dist
 
 ### Verification and limitations
 The synthetic v0.2 fixture completed 9 crossed subject/chapter folds (3 simulated participants x 3 folds); 16 tests passed. Mean temporal PCC: ordinary ridge 0.8933, dynamic ridge 0.8932, shuffled-mel ridge 0.0199, static and zero-EEG baselines approximately zero. The candidate does **not** outperform ordinary ridge in this synthetic test. These results validate plumbing only; no report is human EEG evidence. Outputs are clearly labelled inside `verification/v0.2/`.
+
+## v1.0 — final research-extension release
+
+This release adds a validation-learned **per-mel-band lag bank** and **few-shot labeled participant calibration**. It does not modify the faculty's unavailable original implementation. All earlier baseline and PyTorch candidate modules remain intact.
+
+### Candidate method
+1. Fit separate ridge decoders for signed lags (-16, -8, 0, 8, 16, 24, 32 native-rate frames); select regularization on source validation chapters.
+2. Learn nonnegative mixture weights that sum to one per mel band from centered source validation data; weights are fixed before test. Compare against validation-selected single-lag and joint multelag ridge.
+3. For personalization, fit a regularized residual decoder on one or more **labeled** non-test calibration chapters from the held participant. Report zero-shot and calibrated results separately. Calibration is not unsupervised and is not zero-shot.
+4. Test channel-group and frequency-band removal without retraining. Channel indices are not anatomical regions; perturbation sensitivity is not causal neuroscience evidence.
+5. Export per-fold predictions and optional audio for intelligibility/ASR. Code and synthetic experiment reports are versioned.
+
+### One-command workflow
+From the repository root:
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python run_final.py fixture_v1 --synthetic --cap 300 --permutations 99 --out results/smoke_v1
+```
+On actual EEG data, prepare the complete dataset using `prepare.py` first. To run a one-participant, one-fold pilot:
+```bash
+python run_final.py cache_real --subject sub-001 --chapter-folds 1 --cap 1200 --permutations 99 --out results/pilot
+```
+The runner intentionally requires configured 19-subject x 20-stimulus coverage before a real-data run. If the official dataset has documented missing recordings, review and predeclare a revised protocol instead of silently changing the requirement.
+
+Full benchmark (potentially expensive — 190 outer folds for each of the advanced and adaptive methods):
+```bash
+python run_final.py cache_real --cap 1200 --permutations 999 --save-predictions --out results/full_v1
+```
+Use appropriate CPU/GPU resources and predeclare the cap. The ridge methods are CPU-based; the PyTorch model remains a separate candidate and requires optional dependencies. This command does not train the PyTorch architecture, download any model weights, or perform real waveform reconstruction automatically.
+
+### Optional waveform and Whisper evaluation
+```bash
+python -m pip install -r requirements-asr.txt
+python vocoder.py results/full_v1/adaptive/predictions cache_real/preparation_audit.json . --out results/waveform_metrics.csv --waveforms results/private_waveforms
+python whisper_transcribe.py results/private_waveforms/waveform_index.csv references.csv --out results/asr --model base.en
+```
+Install FFmpeg and download local Whisper model weights as needed. Build `references.csv` from the actual TextGrid annotations with columns `subject,stimulus,segment,reference`; `segment` is the exact start/end sample identifier in waveform_index.csv. Check cut-word policy, transcript text and boundaries in advance. All methods must have matched reference segment coverage; the ASR adapter refuses missing references and unmatched coverage. The waveform audit uses Griffin-Lim, **not** a learned vocoder. HiFi-GAN or another neural vocoder still requires a verified compatible acoustic feature contract and real checkpoint; do not claim one was evaluated. Optional ASR and vocoder runtime not verified in this environment. Keep generated audio and human-data artifacts private and follow dataset licensing.
+
+### v1.0 synthetic verification (not human research evidence)
+21 automated tests passed. The full fixture ran nine crossed subject/chapter folds for both the advanced and adaptive benchmarks. The adaptive bank's fixed-lag control selected eight frames in every fold, matching the intentionally inserted synthetic delay. Mean temporal PCC:
+- Fixed lag: 0.887553
+- Joint multelag ridge: 0.883735
+- Adaptive zero-shot: 0.887597
+- Adaptive labeled calibration: 0.886960
+
+The candidate does not demonstrate a practically meaningful gain over fixed lag on the fixture, and calibration slightly lowers the fixture mean. Report these outcomes honestly. Real-data evaluation, repeated neural training, external-dataset validation and neural vocoder validation remain pending. Q1 novelty must be checked against prior work and supported by statistically and practically meaningful gains on real data, or by a well-supported negative finding.

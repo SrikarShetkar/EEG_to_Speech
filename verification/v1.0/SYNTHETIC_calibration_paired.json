@@ -1,0 +1,27 @@
+{
+  "provenance": "SYNTHETIC",
+  "metric": "temporal_pcc",
+  "inference": "Participant-aggregated exploratory sign-flip sensitivity; shared training folds/stimuli can induce dependence. Not confirmatory inference.",
+  "comparisons": [
+    {
+      "model": "adaptive_calibrated",
+      "baseline": "adaptive_zero_shot",
+      "metric": "temporal_pcc",
+      "n_subjects": 3,
+      "n_matched_runs": 18,
+      "mean_advantage": -0.0006369036459347104,
+      "subject_bootstrap_95ci": [
+        -0.0009529039035163963,
+        -0.0004436750718482263
+      ],
+      "paired_dz": -2.308270979074801,
+      "p_signflip": 0.25,
+      "subject_advantages": {
+        "sub-001": -0.0009529039035163963,
+        "sub-002": -0.0005141319624395088,
+        "sub-003": -0.0004436750718482263
+      },
+      "p_holm": 0.25
+    }
+  ]
+}

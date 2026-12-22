@@ -1,0 +1,2 @@
+-r requirements-vocoder.txt
+openai-whisper

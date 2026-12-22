@@ -3,7 +3,9 @@ __pycache__/
 .venv/
 cache_real/
 fixture_cache/
+fixture_v1/
 smoke/
+smoke_v02/
 results/
 *.npz
 *.pt
@@ -12,3 +14,12 @@ results/
 *.edf
 *.wav
 *.fif
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+private_waveforms/
+ds004408/
+transcripts.csv
+references.csv
