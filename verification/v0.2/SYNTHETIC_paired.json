@@ -1,0 +1,107 @@
+{
+  "provenance": "SYNTHETIC",
+  "metric": "temporal_pcc",
+  "inference": "Participant-aggregated exploratory sign-flip sensitivity; shared training folds/stimuli can induce dependence. Not confirmatory inference.",
+  "comparisons": [
+    {
+      "model": "dynamic_ridge",
+      "baseline": "ridge",
+      "metric": "temporal_pcc",
+      "n_subjects": 3,
+      "n_matched_runs": 18,
+      "mean_advantage": -0.00010079441014112141,
+      "subject_bootstrap_95ci": [
+        -0.00037939869634982343,
+        0.00016378354801658648
+      ],
+      "paired_dz": -0.37075492553240846,
+      "p_signflip": 0.75,
+      "subject_advantages": {
+        "sub-001": -0.00037939869634982343,
+        "sub-002": -8.676808209012732e-05,
+        "sub-003": 0.00016378354801658648
+      },
+      "p_holm": 1.0
+    },
+    {
+      "model": "dynamic_ridge",
+      "baseline": "median",
+      "metric": "temporal_pcc",
+      "n_subjects": 3,
+      "n_matched_runs": 18,
+      "mean_advantage": 0.8931778516190222,
+      "subject_bootstrap_95ci": [
+        0.8926568093559517,
+        0.8938424657244713
+      ],
+      "paired_dz": 1474.5557008186431,
+      "p_signflip": 0.25,
+      "subject_advantages": {
+        "sub-001": 0.8930342797766438,
+        "sub-002": 0.8926568093559517,
+        "sub-003": 0.8938424657244713
+      },
+      "p_holm": 1.0
+    },
+    {
+      "model": "dynamic_ridge",
+      "baseline": "mean",
+      "metric": "temporal_pcc",
+      "n_subjects": 3,
+      "n_matched_runs": 18,
+      "mean_advantage": 0.8931778131136302,
+      "subject_bootstrap_95ci": [
+        0.8926567708505596,
+        0.8938424272190791
+      ],
+      "paired_dz": 1474.555637249846,
+      "p_signflip": 0.25,
+      "subject_advantages": {
+        "sub-001": 0.8930342412712516,
+        "sub-002": 0.8926567708505596,
+        "sub-003": 0.8938424272190791
+      },
+      "p_holm": 1.0
+    },
+    {
+      "model": "dynamic_ridge",
+      "baseline": "shuffled_mel",
+      "metric": "temporal_pcc",
+      "n_subjects": 3,
+      "n_matched_runs": 18,
+      "mean_advantage": 0.8733249146545696,
+      "subject_bootstrap_95ci": [
+        0.8537205477619962,
+        0.886212093923389
+      ],
+      "paired_dz": 50.6102623081216,
+      "p_signflip": 0.25,
+      "subject_advantages": {
+        "sub-001": 0.8537205477619962,
+        "sub-002": 0.886212093923389,
+        "sub-003": 0.8800421022783237
+      },
+      "p_holm": 1.0
+    },
+    {
+      "model": "dynamic_ridge",
+      "baseline": "zero_eeg",
+      "metric": "temporal_pcc",
+      "n_subjects": 3,
+      "n_matched_runs": 18,
+      "mean_advantage": 0.8931775551515787,
+      "subject_bootstrap_95ci": [
+        0.8926564844390233,
+        0.8938422345635654
+      ],
+      "paired_dz": 1474.4275838131055,
+      "p_signflip": 0.25,
+      "subject_advantages": {
+        "sub-001": 0.8930339464521476,
+        "sub-002": 0.8926564844390233,
+        "sub-003": 0.8938422345635654
+      },
+      "p_holm": 1.0
+    }
+  ]
+}

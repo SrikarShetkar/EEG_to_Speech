@@ -1,0 +1,2156 @@
+{
+  "provenance": "SYNTHETIC",
+  "mode": "loso",
+  "chapter_plans": [
+    {
+      "fold": 0,
+      "test": [
+        "01",
+        "02"
+      ],
+      "validation": [
+        "05",
+        "06"
+      ]
+    },
+    {
+      "fold": 1,
+      "test": [
+        "03",
+        "04"
+      ],
+      "validation": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "fold": 2,
+      "test": [
+        "05",
+        "06"
+      ],
+      "validation": [
+        "03",
+        "04"
+      ]
+    }
+  ],
+  "subjects": [
+    "sub-001",
+    "sub-002",
+    "sub-003"
+  ],
+  "config": {
+    "cache": "/tmp/eeg_v02_fixture",
+    "out": "/tmp/eeg_v02_results",
+    "mode": "loso",
+    "subject": null,
+    "chapter_folds": 0,
+    "cap": 300,
+    "permutations": 99,
+    "allow_synthetic": true
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "seconds": 0.6187053579999429,
+  "reports": [
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9750098295083487,
+      "envelope_null": {
+        "observed": 0.9716631488119241,
+        "p_upper": 0.01,
+        "null_mean": -0.005183146941197998,
+        "null_q95": 0.11902877804028705,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.1,
+        "beta": 0,
+        "gamma": 1,
+        "validation_pcc": 0.8910771933876678
+      },
+      "grid": [
+        {
+          "val_pcc": 0.891011890681029,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8908188412965427,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8831675119853359,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8887720762630626,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8885189681224446,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8834573517197553,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.890972937277302,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8910771933876678,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8871116473677972,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8900842569811731,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8899979124938625,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8869353004047938,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8866928545368633,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8866209106551791,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8850828338631186,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8918314091236065,
+        "p_upper": 0.01,
+        "null_mean": -0.002444293636112057,
+        "null_q95": 0.11165850598832677,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.5,
+          "top_k": {
+            "1": 0.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-002/03",
+          "sub-002/04",
+          "sub-003/03",
+          "sub-003/04"
+        ],
+        "validation": [
+          "sub-002/05",
+          "sub-002/06",
+          "sub-003/05",
+          "sub-003/06"
+        ],
+        "test": [
+          "sub-001/01",
+          "sub-001/02"
+        ]
+      },
+      "subject": "sub-001",
+      "chapter_fold": 0
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.973010075705961,
+      "envelope_null": {
+        "observed": 0.973168851348027,
+        "p_upper": 0.01,
+        "null_mean": -0.03271841735177436,
+        "null_q95": 0.10543004797835763,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.1,
+        "beta": 0,
+        "gamma": 1,
+        "validation_pcc": 0.8926903186583335
+      },
+      "grid": [
+        {
+          "val_pcc": 0.8922980739125488,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.892668009721545,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.883576062142974,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8910162622466231,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.890676111111892,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8836787036542416,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8921648836632293,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8926903186583335,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8886792631553513,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8922038303005811,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.89217772159421,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8883993583669215,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8886207665341037,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.888471496607224,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8860054316517437,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8940141330584535,
+        "p_upper": 0.01,
+        "null_mean": -0.03325812173136401,
+        "null_q95": 0.09330361954460047,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-002/05",
+          "sub-002/06",
+          "sub-003/05",
+          "sub-003/06"
+        ],
+        "validation": [
+          "sub-002/01",
+          "sub-002/02",
+          "sub-003/01",
+          "sub-003/02"
+        ],
+        "test": [
+          "sub-001/03",
+          "sub-001/04"
+        ]
+      },
+      "subject": "sub-001",
+      "chapter_fold": 1
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9721711153323433,
+      "envelope_null": {
+        "observed": 0.9761675046488046,
+        "p_upper": 0.01,
+        "null_mean": -0.016302570451197533,
+        "null_q95": 0.1333423255064168,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.1,
+        "beta": 1,
+        "gamma": 0,
+        "validation_pcc": 0.895625908800253
+      },
+      "grid": [
+        {
+          "val_pcc": 0.893094013948458,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.894470791003904,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8915034365321728,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8952619109659543,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.895625908800253,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8931623463176708,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8929075270364707,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.893990789466321,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8935948006374514,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.894999832071209,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8954106716569841,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8948240675878443,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8947883564716518,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8949116996362222,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8946340583991746,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8932566758332379,
+        "p_upper": 0.01,
+        "null_mean": -0.01515207097370924,
+        "null_q95": 0.11295622053594784,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.5,
+          "top_k": {
+            "1": 0.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-002/01",
+          "sub-002/02",
+          "sub-003/01",
+          "sub-003/02"
+        ],
+        "validation": [
+          "sub-002/03",
+          "sub-002/04",
+          "sub-003/03",
+          "sub-003/04"
+        ],
+        "test": [
+          "sub-001/05",
+          "sub-001/06"
+        ]
+      },
+      "subject": "sub-001",
+      "chapter_fold": 2
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9754849021289075,
+      "envelope_null": {
+        "observed": 0.9742342218439461,
+        "p_upper": 0.01,
+        "null_mean": -0.00569297645514347,
+        "null_q95": 0.11119299297165822,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.1,
+        "beta": 0,
+        "gamma": 1,
+        "validation_pcc": 0.8921893594223284
+      },
+      "grid": [
+        {
+          "val_pcc": 0.8919723077793138,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8921042377274138,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8852353592396377,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8902216128770379,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8901093340021444,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8856559914884077,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8919300668987583,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8921893594223284,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.889042016521496,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8913711887612593,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8913765221797292,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8888778870614211,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.888364761181274,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8883457167379601,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8871872704487049,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8942899264659341,
+        "p_upper": 0.01,
+        "null_mean": -0.0031164056222958377,
+        "null_q95": 0.1050556999860235,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.5,
+          "top_k": {
+            "1": 0.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/03",
+          "sub-001/04",
+          "sub-003/03",
+          "sub-003/04"
+        ],
+        "validation": [
+          "sub-001/05",
+          "sub-001/06",
+          "sub-003/05",
+          "sub-003/06"
+        ],
+        "test": [
+          "sub-002/01",
+          "sub-002/02"
+        ]
+      },
+      "subject": "sub-002",
+      "chapter_fold": 0
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9717242244571656,
+      "envelope_null": {
+        "observed": 0.972153680626507,
+        "p_upper": 0.01,
+        "null_mean": -0.034708231371169615,
+        "null_q95": 0.1168356223218267,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.01,
+        "beta": 1,
+        "gamma": 1,
+        "validation_pcc": 0.8913543393120689
+      },
+      "grid": [
+        {
+          "val_pcc": 0.8909154208043527,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.89105448277167,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8826439741912054,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8903583897618024,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8899594373995028,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8829852220669326,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8907988452476647,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8911419039306281,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8873280312575337,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8913543393120689,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.89126141718614,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8874460649615318,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8882167056236838,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8880465977500736,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8854789093051347,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8955545465321615,
+        "p_upper": 0.01,
+        "null_mean": -0.03517118831510002,
+        "null_q95": 0.09639432271820736,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/05",
+          "sub-001/06",
+          "sub-003/05",
+          "sub-003/06"
+        ],
+        "validation": [
+          "sub-001/01",
+          "sub-001/02",
+          "sub-003/01",
+          "sub-003/02"
+        ],
+        "test": [
+          "sub-002/03",
+          "sub-002/04"
+        ]
+      },
+      "subject": "sub-002",
+      "chapter_fold": 1
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9723107842812866,
+      "envelope_null": {
+        "observed": 0.9745367284509749,
+        "p_upper": 0.01,
+        "null_mean": -0.014699452978787293,
+        "null_q95": 0.13751512659397475,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 1,
+        "beta": 1,
+        "gamma": 1,
+        "validation_pcc": 0.8941828995646539
+      },
+      "grid": [
+        {
+          "val_pcc": 0.8915952142300045,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8936408498742252,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8910664976850371,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.893542384117656,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8941719516944462,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8924966249864406,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8913656049215801,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8928945325564772,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8932154920974754,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8934390231530958,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.894053718506373,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8941828995646539,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8927963535552992,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8930184819816913,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8933724397674039,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8881253337551261,
+        "p_upper": 0.01,
+        "null_mean": -0.013347315074738275,
+        "null_q95": 0.11674706557306005,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.5,
+          "top_k": {
+            "1": 0.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/01",
+          "sub-001/02",
+          "sub-003/01",
+          "sub-003/02"
+        ],
+        "validation": [
+          "sub-001/03",
+          "sub-001/04",
+          "sub-003/03",
+          "sub-003/04"
+        ],
+        "test": [
+          "sub-002/05",
+          "sub-002/06"
+        ]
+      },
+      "subject": "sub-002",
+      "chapter_fold": 2
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9752729615609099,
+      "envelope_null": {
+        "observed": 0.9711170780622178,
+        "p_upper": 0.01,
+        "null_mean": -0.0061475450705479025,
+        "null_q95": 0.11840982955823887,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.1,
+        "beta": 0,
+        "gamma": 1,
+        "validation_pcc": 0.8917599770435845
+      },
+      "grid": [
+        {
+          "val_pcc": 0.8917156546756668,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8915062978346657,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8844035925201282,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8892186206612815,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8890381401280889,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8843259586994994,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8917096977275852,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8917599770435845,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8881097160336001,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8906792719794672,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8906125238671958,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8877726816281896,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.886863315699842,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8868357868358328,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8855328566528052,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8925684345635756,
+        "p_upper": 0.01,
+        "null_mean": -0.0034750308253684264,
+        "null_q95": 0.1042336481080185,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.5,
+          "top_k": {
+            "1": 0.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/03",
+          "sub-001/04",
+          "sub-002/03",
+          "sub-002/04"
+        ],
+        "validation": [
+          "sub-001/05",
+          "sub-001/06",
+          "sub-002/05",
+          "sub-002/06"
+        ],
+        "test": [
+          "sub-003/01",
+          "sub-003/02"
+        ]
+      },
+      "subject": "sub-003",
+      "chapter_fold": 0
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9730428434100791,
+      "envelope_null": {
+        "observed": 0.9720473761123183,
+        "p_upper": 0.01,
+        "null_mean": -0.03710133547086902,
+        "null_q95": 0.10277671863909488,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.01,
+        "beta": 1,
+        "gamma": 1,
+        "validation_pcc": 0.8927078057594021
+      },
+      "grid": [
+        {
+          "val_pcc": 0.8921517244020108,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8921762262958632,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8829094244776077,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8918250742464187,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.891282210417171,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8835545919144794,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8920752836079064,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8923527710468425,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8879734334713418,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8927078057594021,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8925351621702229,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8882401122582768,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8900247296351644,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8897854242632169,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8867220220031169,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8967385899173658,
+        "p_upper": 0.01,
+        "null_mean": -0.03767314341005313,
+        "null_q95": 0.09178718857759931,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/05",
+          "sub-001/06",
+          "sub-002/05",
+          "sub-002/06"
+        ],
+        "validation": [
+          "sub-001/01",
+          "sub-001/02",
+          "sub-002/01",
+          "sub-002/02"
+        ],
+        "test": [
+          "sub-003/03",
+          "sub-003/04"
+        ]
+      },
+      "subject": "sub-003",
+      "chapter_fold": 1
+    },
+    {
+      "lag_direction": "post",
+      "lags": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "validation_envelope_pcc": 0.9730528639660898,
+      "envelope_null": {
+        "observed": 0.9750922211911655,
+        "p_upper": 0.01,
+        "null_mean": -0.017530227222785577,
+        "null_q95": 0.12687758935277604,
+        "permutations": 99
+      },
+      "selected": {
+        "alpha": 0.1,
+        "beta": 1,
+        "gamma": 1,
+        "validation_pcc": 0.8952454068603573
+      },
+      "grid": [
+        {
+          "val_pcc": 0.8937741901239771,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8944965732617913,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8907267080433674,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.895013826744788,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8951968126595877,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8924842060741538,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 0
+        },
+        {
+          "val_pcc": 0.8936501284336098,
+          "alpha": 0.01,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.894316856961697,
+          "alpha": 0.1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8928987741529129,
+          "alpha": 1,
+          "beta": 0,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8950249712068559,
+          "alpha": 0.01,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8952454068603573,
+          "alpha": 0.1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.894066992709886,
+          "alpha": 1,
+          "beta": 1,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8943854248205191,
+          "alpha": 0.01,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8944690546925346,
+          "alpha": 0.1,
+          "beta": 4,
+          "gamma": 1
+        },
+        {
+          "val_pcc": 0.8940340499551738,
+          "alpha": 1,
+          "beta": 4,
+          "gamma": 1
+        }
+      ],
+      "dynamic_null": {
+        "observed": 0.8922197513778388,
+        "p_upper": 0.01,
+        "null_mean": -0.01588153445446986,
+        "null_q95": 0.11028726439405925,
+        "permutations": 99
+      },
+      "retrieval": {
+        "ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "dynamic_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "shuffled_mel": {
+          "candidates": 2,
+          "mrr": 0.5,
+          "top_k": {
+            "1": 0.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "zero_eeg": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/01",
+          "sub-001/02",
+          "sub-002/01",
+          "sub-002/02"
+        ],
+        "validation": [
+          "sub-001/03",
+          "sub-001/04",
+          "sub-002/03",
+          "sub-002/04"
+        ],
+        "test": [
+          "sub-003/05",
+          "sub-003/06"
+        ]
+      },
+      "subject": "sub-003",
+      "chapter_fold": 2
+    }
+  ]
+}

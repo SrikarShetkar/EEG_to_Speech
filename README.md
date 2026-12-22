@@ -71,3 +71,42 @@ python -m pip install -r requirements-vocoder.txt
 python vocoder.py results/loso_extended/predictions cache_real/preparation_audit.json . --out results/waveform_metrics.csv
 ```
 Input surrogates repeat decoding using channel permutation and Fourier phase randomization; mismatched-run audio is a descriptive negative control, not a calibrated test (only two held-out chapters). These can be slow. Retrieval uses disjoint native-rate 344-frame segments and tie-aware expected rank, with candidate pool restricted per held-out subject/fold. Chance is reported, not a significance test. Griffin-Lim uses the exact prepared magnitude-mel convention, and evaluates every complete nonoverlapping window on exported ridge and static baseline predictions. Real-data prep and vocoder modules are syntax-checked only in the present runtime; independently verify audio alignment, scale, waveform length and evaluation coverage before interpreting scores. The neural module exports contiguous nonoverlapping frame predictions starting at the same interior margin; point the vocoder at its predictions directory. Trim ridge predictions to the same complete-window coverage before paired comparisons. No WER/CER or learned vocoder evaluation is provided.
+
+## v0.2: repeated-chapter validation and dynamic-regression extension
+
+The original v0.1 scripts remain unchanged. New modules:
+
+- `audit_cache.py`: verify configured participant/stimulus counts, observed coverage, exact duplicate EEG arrays and expected real-data feature dimensions. Structural checks do not prove stimulus identity or synchrony.
+- `advanced.py`: new candidate dynamic-regularized ridge decoder, using a weighted native-rate temporal derivative and within-run demeaned spectral objective. Select lag direction, ridge penalty and objective weights using validation data exclusively. Compare with ridge, mean, median, shuffled-mel and zero-input controls. Evaluate temporal PCC, centered MAE, derivative PCC, variance ratio, retrieval and circular-shift controls.
+- Repeated chapter holdouts: partition chapters into disjoint two-chapter blocks; rotate held-out and validation blocks independently of subject LOSO. When using all folds, each complete chapter block is tested once for each subject. Incomplete trailing blocks are training-only; use a divisible block size for the 20-chapter dataset. Freeze the fold plan before inspecting outputs.
+- `paired_statistics.py`: pair identical participant/stimulus/fold observations, average within participants, compute exploratory sign-flip tests, bootstrap intervals, paired effect sizes and Holm correction. Shared stimuli/training sets create dependence; these are sensitivity analyses, not definitive independent-population inference.
+- `asr_metrics.py`: WER/CER from completed, externally generated ASR transcripts, with shared reference/segment coverage checks. Empty completed hypotheses count as deletions. No ASR model is downloaded or invoked automatically.
+- All code is offline; no claim of strict streaming causality or proven algorithmic novelty.
+
+### Run the advanced verification fixture
+```bash
+python fixture.py fixture_cache
+python audit_cache.py fixture_cache --expected-subjects 3 --expected-stimuli 6 --out synthetic_audit.json
+python advanced.py fixture_cache --mode loso --cap 300 --permutations 99 --allow-synthetic --out smoke_v02
+python paired_statistics.py smoke_v02/run_metrics.csv --out smoke_v02/paired.json
+python -m unittest discover -s tests -v
+```
+
+### Real data (perform after alignment is verified)
+```bash
+python audit_cache.py cache_real --out cache_audit.json
+python advanced.py cache_real --mode loso --subject sub-001 --chapter-folds 1 --cap 1200 --out results/advanced_pilot
+python advanced.py cache_real --mode loso --cap 1200 --out results/advanced_loso
+python paired_statistics.py results/advanced_loso/run_metrics.csv --out results/advanced_loso/paired.json
+```
+Full crossed LOSO can be expensive (19 x 10 chapter-fold fits). Dry run a pilot to verify resource requirements; don't use held-out outcomes to change the predeclared protocol. Final analysis must document cap, compute, all exclusions and split manifest. Evaluate all 19 participants before interpreting cross-subject results.
+
+### ASR metrics
+Create a CSV with columns `subject,stimulus,segment,model,reference,hypothesis,status`; include all planned segments for each model and use `status=completed` only after transcription. Provide exact segment-level references derived from the aligned TextGrids (not guessed). Run:
+```bash
+python asr_metrics.py transcripts.csv --out asr_metrics.json
+```
+Models must share reference texts and segment keys. This only computes edit-distance metrics; it does not validate the real neural vocoder or ASR itself.
+
+### Verification and limitations
+The synthetic v0.2 fixture completed 9 crossed subject/chapter folds (3 simulated participants x 3 folds); 16 tests passed. Mean temporal PCC: ordinary ridge 0.8933, dynamic ridge 0.8932, shuffled-mel ridge 0.0199, static and zero-EEG baselines approximately zero. The candidate does **not** outperform ordinary ridge in this synthetic test. These results validate plumbing only; no report is human EEG evidence. Outputs are clearly labelled inside `verification/v0.2/`.
