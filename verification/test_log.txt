@@ -1,0 +1,12 @@
+test_constant_correlation (test_experiment.AuditTest.test_constant_correlation) ... ok
+test_input_controls (test_experiment.AuditTest.test_input_controls) ... ok
+test_known_signal (test_experiment.AuditTest.test_known_signal) ... ok
+test_lag_direction (test_experiment.AuditTest.test_lag_direction) ... ok
+test_no_stimulus_or_subject_overlap (test_experiment.AuditTest.test_no_stimulus_or_subject_overlap) ... ok
+test_null_cannot_zero (test_experiment.AuditTest.test_null_cannot_zero) ... ok
+test_retrieval_ties (test_experiment.AuditTest.test_retrieval_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.169s
+
+OK

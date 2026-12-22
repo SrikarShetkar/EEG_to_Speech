@@ -1,0 +1,2 @@
+subject,stimulus,eeg,audio,channels_tsv,eeg_offset_s
+sub-001,01,ds004408/sub-001/eeg/REPLACE_WITH_ACTUAL_FILE.bdf,ds004408/stimuli/audio01.wav,ds004408/sub-001/eeg/REPLACE_WITH_ACTUAL_CHANNELS.tsv,0

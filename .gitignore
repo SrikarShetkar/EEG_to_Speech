@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+cache_real/
+fixture_cache/
+smoke/
+results/
+*.npz
+*.pt
+*.pth
+*.bdf
+*.edf
+*.wav
+*.fif

@@ -1,0 +1,547 @@
+{
+  "provenance": "SYNTHETIC",
+  "mode": "loso",
+  "subjects": [
+    "sub-001",
+    "sub-002",
+    "sub-003"
+  ],
+  "frame_rate": 86.1328125,
+  "training_frame_cap": 400,
+  "reports": [
+    {
+      "selected_direction": "post_stimulus",
+      "lags_samples": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "lag_ms": [
+        0.0,
+        46.439909297052154,
+        92.87981859410431,
+        139.31972789115648,
+        185.75963718820861,
+        232.19954648526078,
+        278.63945578231295,
+        325.07936507936506,
+        371.51927437641723
+      ],
+      "validation_pcc": {
+        "post_stimulus": 0.9703466982741529,
+        "pre_stimulus": 0.2894601530611306,
+        "zero": 0.19238648686800516
+      },
+      "alpha": 0.01,
+      "envelope_null": {
+        "observed": 0.9761732753131642,
+        "p_upper": 0.01,
+        "null_mean": -0.0164493730544204,
+        "null_q95": 0.1319822318717911,
+        "permutations": 99
+      },
+      "mel_null": {
+        "observed": 0.8945427240299952,
+        "p_upper": 0.01,
+        "null_mean": -0.015505816080379802,
+        "null_q95": 0.11148621280782128,
+        "permutations": 99
+      },
+      "scaling": [
+        {
+          "training_stimuli": 1,
+          "training_runs": 2,
+          "envelope_test_pcc": 0.9748484437553916,
+          "envelope_test_mae": 0.1797983799903358,
+          "mel_test_pcc": 0.8918226275960298,
+          "mel_test_mae": 0.09929519077528477
+        },
+        {
+          "training_stimuli": 2,
+          "training_runs": 4,
+          "envelope_test_pcc": 0.9759415472791342,
+          "envelope_test_mae": 0.17300155331487616,
+          "mel_test_pcc": 0.8939978410880299,
+          "mel_test_mae": 0.0975701975759441
+        },
+        {
+          "training_stimuli": 3,
+          "training_runs": 6,
+          "envelope_test_pcc": 0.9761732753131642,
+          "envelope_test_mae": 0.17236700307652603,
+          "mel_test_pcc": 0.8945427240299952,
+          "mel_test_mae": 0.09759193434116638
+        }
+      ],
+      "mel_retrieval": {
+        "mel_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mel_mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mel_median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "mel_input_nulls": {
+        "channel_permutation": {
+          "observed": 0.8945427240299952,
+          "null_mean": 0.332165878430429,
+          "null_q95": 0.8868330764613044,
+          "replicates": 9,
+          "p_upper": 0.1
+        },
+        "phase_randomization": {
+          "observed": 0.8945427240299952,
+          "null_mean": 0.01960438057986423,
+          "null_q95": 0.13464011455949793,
+          "replicates": 9,
+          "p_upper": 0.1
+        },
+        "mismatched_run": {
+          "observed": 0.8945427240299952,
+          "null_mean": 0.033066027210908316,
+          "null_q95": 0.033066027210908316,
+          "replicates": 9
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-002/01",
+          "sub-002/02",
+          "sub-002/03",
+          "sub-003/01",
+          "sub-003/02",
+          "sub-003/03"
+        ],
+        "val": [
+          "sub-002/04",
+          "sub-003/04"
+        ],
+        "test": [
+          "sub-001/05",
+          "sub-001/06"
+        ]
+      },
+      "fold": "sub-001"
+    },
+    {
+      "selected_direction": "post_stimulus",
+      "lags_samples": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "lag_ms": [
+        0.0,
+        46.439909297052154,
+        92.87981859410431,
+        139.31972789115648,
+        185.75963718820861,
+        232.19954648526078,
+        278.63945578231295,
+        325.07936507936506,
+        371.51927437641723
+      ],
+      "validation_pcc": {
+        "post_stimulus": 0.9708719986718571,
+        "pre_stimulus": 0.26194763091238304,
+        "zero": 0.17090030885724522
+      },
+      "alpha": 0.01,
+      "envelope_null": {
+        "observed": 0.9756587909494079,
+        "p_upper": 0.01,
+        "null_mean": -0.015209573839343448,
+        "null_q95": 0.13601233910508675,
+        "permutations": 99
+      },
+      "mel_null": {
+        "observed": 0.8915510349216507,
+        "p_upper": 0.01,
+        "null_mean": -0.013579420162211643,
+        "null_q95": 0.1171497358505038,
+        "permutations": 99
+      },
+      "scaling": [
+        {
+          "training_stimuli": 1,
+          "training_runs": 2,
+          "envelope_test_pcc": 0.974297885737782,
+          "envelope_test_mae": 0.17963613752565527,
+          "mel_test_pcc": 0.889636726006993,
+          "mel_test_mae": 0.10114677674553893
+        },
+        {
+          "training_stimuli": 2,
+          "training_runs": 4,
+          "envelope_test_pcc": 0.9754161678367684,
+          "envelope_test_mae": 0.17467422810488636,
+          "mel_test_pcc": 0.8910094031820308,
+          "mel_test_mae": 0.09966493449452499
+        },
+        {
+          "training_stimuli": 3,
+          "training_runs": 6,
+          "envelope_test_pcc": 0.9756587909494079,
+          "envelope_test_mae": 0.17288650676728767,
+          "mel_test_pcc": 0.8915510349216507,
+          "mel_test_mae": 0.1000451367085491
+        }
+      ],
+      "mel_retrieval": {
+        "mel_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mel_mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mel_median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "mel_input_nulls": {
+        "channel_permutation": {
+          "observed": 0.8915510349216507,
+          "null_mean": 0.31471280407196534,
+          "null_q95": 0.8851169500565856,
+          "replicates": 9,
+          "p_upper": 0.1
+        },
+        "phase_randomization": {
+          "observed": 0.8915510349216507,
+          "null_mean": 0.020746262656319524,
+          "null_q95": 0.14114844515150493,
+          "replicates": 9,
+          "p_upper": 0.1
+        },
+        "mismatched_run": {
+          "observed": 0.8915510349216507,
+          "null_mean": 0.03535784292939149,
+          "null_q95": 0.03535784292939149,
+          "replicates": 9
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/01",
+          "sub-001/02",
+          "sub-001/03",
+          "sub-003/01",
+          "sub-003/02",
+          "sub-003/03"
+        ],
+        "val": [
+          "sub-001/04",
+          "sub-003/04"
+        ],
+        "test": [
+          "sub-002/05",
+          "sub-002/06"
+        ]
+      },
+      "fold": "sub-002"
+    },
+    {
+      "selected_direction": "post_stimulus",
+      "lags_samples": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "lag_ms": [
+        0.0,
+        46.439909297052154,
+        92.87981859410431,
+        139.31972789115648,
+        185.75963718820861,
+        232.19954648526078,
+        278.63945578231295,
+        325.07936507936506,
+        371.51927437641723
+      ],
+      "validation_pcc": {
+        "post_stimulus": 0.9717760369170134,
+        "pre_stimulus": 0.28220323299671585,
+        "zero": 0.1837465126753116
+      },
+      "alpha": 0.001,
+      "envelope_null": {
+        "observed": 0.9756570467391079,
+        "p_upper": 0.01,
+        "null_mean": -0.01759879092154975,
+        "null_q95": 0.1243620793927088,
+        "permutations": 99
+      },
+      "mel_null": {
+        "observed": 0.8931173583443557,
+        "p_upper": 0.01,
+        "null_mean": -0.01640091625067807,
+        "null_q95": 0.11115894272028179,
+        "permutations": 99
+      },
+      "scaling": [
+        {
+          "training_stimuli": 1,
+          "training_runs": 2,
+          "envelope_test_pcc": 0.9738506755487109,
+          "envelope_test_mae": 0.18148414811977004,
+          "mel_test_pcc": 0.8904159024390785,
+          "mel_test_mae": 0.10027763148551037
+        },
+        {
+          "training_stimuli": 2,
+          "training_runs": 4,
+          "envelope_test_pcc": 0.9752103528951039,
+          "envelope_test_mae": 0.17676930487670486,
+          "mel_test_pcc": 0.8928306265566963,
+          "mel_test_mae": 0.09830879406507739
+        },
+        {
+          "training_stimuli": 3,
+          "training_runs": 6,
+          "envelope_test_pcc": 0.9756570467391079,
+          "envelope_test_mae": 0.17501137873709716,
+          "mel_test_pcc": 0.8931173583443557,
+          "mel_test_mae": 0.09869380495966287
+        }
+      ],
+      "mel_retrieval": {
+        "mel_ridge": {
+          "candidates": 2,
+          "mrr": 1.0,
+          "top_k": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mel_mean": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "mel_median": {
+          "candidates": 2,
+          "mrr": 0.75,
+          "top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "chance_top_k": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "mel_input_nulls": {
+        "channel_permutation": {
+          "observed": 0.8931173583443557,
+          "null_mean": 0.25835199634486955,
+          "null_q95": 0.8879118784400923,
+          "replicates": 9,
+          "p_upper": 0.1
+        },
+        "phase_randomization": {
+          "observed": 0.8931173583443557,
+          "null_mean": 0.02126244153910857,
+          "null_q95": 0.12953592550063664,
+          "replicates": 9,
+          "p_upper": 0.1
+        },
+        "mismatched_run": {
+          "observed": 0.8931173583443557,
+          "null_mean": 0.04287728436313911,
+          "null_q95": 0.04287728436313911,
+          "replicates": 9
+        }
+      },
+      "splits": {
+        "train": [
+          "sub-001/01",
+          "sub-001/02",
+          "sub-001/03",
+          "sub-002/01",
+          "sub-002/02",
+          "sub-002/03"
+        ],
+        "val": [
+          "sub-001/04",
+          "sub-002/04"
+        ],
+        "test": [
+          "sub-003/05",
+          "sub-003/06"
+        ]
+      },
+      "fold": "sub-003"
+    }
+  ],
+  "summary": {
+    "envelope_post_stimulus": {
+      "pcc_run_mean": 0.9758297043338934,
+      "mae_run_mean": 0.1734216295269703,
+      "subject_bootstrap_95ci": [
+        0.975657046739108,
+        0.9761732753131641
+      ]
+    },
+    "envelope_pre_stimulus": {
+      "pcc_run_mean": 0.22118086823312455,
+      "mae_run_mean": 0.7809781509988466,
+      "subject_bootstrap_95ci": [
+        0.2143259619239848,
+        0.232417149709894
+      ]
+    },
+    "envelope_zero": {
+      "pcc_run_mean": 0.19334661360241312,
+      "mae_run_mean": 0.7918663285764884,
+      "subject_bootstrap_95ci": [
+        0.18252187886315904,
+        0.2004364043734094
+      ]
+    },
+    "envelope_shuffled_train": {
+      "pcc_run_mean": 0.25754504937232797,
+      "mae_run_mean": 0.7894173125227497,
+      "subject_bootstrap_95ci": [
+        0.24382812885122687,
+        0.28001359335673676
+      ]
+    },
+    "envelope_selected": {
+      "pcc_run_mean": 0.9758297043338934,
+      "mae_run_mean": 0.1734216295269703,
+      "subject_bootstrap_95ci": [
+        0.975657046739108,
+        0.9761732753131641
+      ]
+    },
+    "mel_ridge": {
+      "pcc_run_mean": 0.8930703724320006,
+      "mae_run_mean": 0.09877695866979279,
+      "subject_bootstrap_95ci": [
+        0.8915510349216507,
+        0.8945427240299951
+      ]
+    },
+    "mel_mean": {
+      "pcc_run_mean": 2.3293882123187615e-07,
+      "mae_run_mean": 0.24717427790164948,
+      "subject_bootstrap_95ci": [
+        2.3293882123187615e-07,
+        2.3293882123187615e-07
+      ]
+    },
+    "mel_median": {
+      "pcc_run_mean": -2.0282038581953543e-07,
+      "mae_run_mean": 0.24782854318618774,
+      "subject_bootstrap_95ci": [
+        -2.0282038581953543e-07,
+        -2.0282038581953543e-07
+      ]
+    }
+  }
+}

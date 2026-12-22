@@ -1,0 +1,4 @@
+-r requirements.txt
+mne>=1.6,<2
+librosa>=0.10.2,<1
+soundfile>=0.12,<1
